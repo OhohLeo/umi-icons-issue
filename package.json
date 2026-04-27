@@ -1,0 +1,22 @@
+{
+  "name": "umi-icons-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "max setup"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.2.1",
+    "@umijs/max": "^4.6.48",
+    "@umijs/plugins": "^4.6.48",
+    "antd": "^6.3.7",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "overrides": {
+    "@ant-design/icons": "^6.2.1"
+  },
+  "resolutions": {
+    "@ant-design/icons": "^6.2.1"
+  }
+}
